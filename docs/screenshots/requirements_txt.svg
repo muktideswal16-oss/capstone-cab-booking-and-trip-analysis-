@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 236" width="920" height="236">
+  <rect width="920" height="236" rx="14" fill="#0f172a" stroke="#334155" stroke-width="1.5"/>
+  <rect width="920" height="44" rx="14" fill="#1e293b"/>
+  <rect y="30" width="920" height="14" fill="#1e293b"/>
+  <circle cx="24" cy="22" r="6" fill="#ef4444"/>
+  <circle cx="44" cy="22" r="6" fill="#f59e0b"/>
+  <circle cx="64" cy="22" r="6" fill="#10b981"/>
+  <text x="460" y="27" text-anchor="middle" fill="#cbd5e1" font-family="Menlo, Monaco, monospace" font-size="13" font-weight="600">requirements.txt</text>
+  <text x="20" y="66" fill="#475569" font-family="Menlo, Monaco, monospace" font-size="12"> 1</text>
+  <text x="54" y="66" xml:space="preserve" fill="#e2e8f0" font-family="Menlo, Monaco, monospace" font-size="12.5">numpy&gt;=1.26.4</text>
+  <text x="20" y="86" fill="#475569" font-family="Menlo, Monaco, monospace" font-size="12"> 2</text>
+  <text x="54" y="86" xml:space="preserve" fill="#e2e8f0" font-family="Menlo, Monaco, monospace" font-size="12.5">pandas&gt;=2.2.2</text>
+  <text x="20" y="106" fill="#475569" font-family="Menlo, Monaco, monospace" font-size="12"> 3</text>
+  <text x="54" y="106" xml:space="preserve" fill="#e2e8f0" font-family="Menlo, Monaco, monospace" font-size="12.5">pydantic&gt;=2.7.0</text>
+  <text x="20" y="126" fill="#475569" font-family="Menlo, Monaco, monospace" font-size="12"> 4</text>
+  <text x="54" y="126" xml:space="preserve" fill="#e2e8f0" font-family="Menlo, Monaco, monospace" font-size="12.5">scikit-learn&gt;=1.4.2</text>
+  <text x="20" y="146" fill="#475569" font-family="Menlo, Monaco, monospace" font-size="12"> 5</text>
+  <text x="54" y="146" xml:space="preserve" fill="#e2e8f0" font-family="Menlo, Monaco, monospace" font-size="12.5">matplotlib&gt;=3.8.4</text>
+  <text x="20" y="166" fill="#475569" font-family="Menlo, Monaco, monospace" font-size="12"> 6</text>
+  <text x="54" y="166" xml:space="preserve" fill="#e2e8f0" font-family="Menlo, Monaco, monospace" font-size="12.5">plotly&gt;=5.20.0</text>
+  <text x="20" y="186" fill="#475569" font-family="Menlo, Monaco, monospace" font-size="12"> 7</text>
+  <text x="54" y="186" xml:space="preserve" fill="#e2e8f0" font-family="Menlo, Monaco, monospace" font-size="12.5">streamlit&gt;=1.33.0</text>
+</svg>
