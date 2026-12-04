@@ -5,7 +5,7 @@ This document walks through what happens end-to-end when you run **Cab Booking &
 ## Overview
 
 <p align="center">
-  <img width="100%" alt="workflow_diagram" src="docs/workflow_diagram.svg" />
+  <img width="100%" alt="workflow_diagram" src="docs/workflow_diagram.png" />
 </p>
 
 ## Step 1: Bronze (ingestion)

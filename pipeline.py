@@ -70,7 +70,7 @@ def export_interactive_dashboard_html(gold_df: pd.DataFrame, output_path: str = 
         import plotly.graph_objects as go
         from plotly.subplots import make_subplots
 
-        cab_fare = gold_df.groupby("Cab_Type")["Fare_INR"].mean().reset_index()
+        cab_fare = gold_df.groupby("Cab_Type")["Fare_INR"].mean().sort_values().reset_index()
         date_summary = gold_df.sort_values("Pickup_Time")
 
         fig = make_subplots(
@@ -167,7 +167,7 @@ def export_interactive_dashboard_html(gold_df: pd.DataFrame, output_path: str = 
         fig.write_html(output_path, include_plotlyjs="cdn")
     except ImportError:
         # Lightweight Plotly.js fallback when plotly package is not installed locally
-        cab_fare = gold_df.groupby("Cab_Type")["Fare_INR"].mean().round(2).to_dict()
+        cab_fare = gold_df.groupby("Cab_Type")["Fare_INR"].mean().sort_values().round(2).to_dict()
         date_df = gold_df.sort_values("Pickup_Time")
         payload = {
             "dist": gold_df["Distance_Km"].tolist(),

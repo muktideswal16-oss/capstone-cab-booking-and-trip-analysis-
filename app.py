@@ -71,7 +71,7 @@ tab1, tab2, tab3, tab4 = st.tabs([
 
 with tab1:
     st.subheader("Interactive 2×2 Trip & Fare Overview")
-    cab_fare = filtered_df.groupby("Cab_Type")["Fare_INR"].mean().reset_index()
+    cab_fare = filtered_df.groupby("Cab_Type")["Fare_INR"].mean().sort_values().reset_index()
     date_summary = filtered_df.sort_values("Pickup_Time")
 
     fig = make_subplots(

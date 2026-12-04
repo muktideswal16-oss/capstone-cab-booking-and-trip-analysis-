@@ -44,7 +44,7 @@ Urban ride-hailing trip logs are frequently incomplete. GPS drop-offs or pickup 
 ## 🏗️ Architecture
 
 <p align="center">
-  <img width="100%" alt="workflow_diagram" src="docs/workflow_diagram.svg" />
+  <img width="100%" alt="workflow_diagram" src="docs/workflow_diagram.png" />
 </p>
 
 | Layer | Path | Rows × Cols | Responsibility |
@@ -90,7 +90,7 @@ Distance_Km ∈ (0, 500]   ·   Fare_INR ∈ (0, 20000]   ·   Cab_Type ∈ {Sed
 ### Correlation & commute demand insights
 
 <p align="center">
-  <img width="100%" alt="Correlation Matrix and Demand Windows" src="docs/correlation_and_fleet.svg" />
+  <img width="100%" alt="Correlation Matrix and Demand Windows" src="docs/correlation_and_fleet.png" />
 </p>
 
 - **Distance–Duration coupling (`r = 0.99`):** longer routes consistently require proportionally more travel time.
@@ -102,7 +102,7 @@ Distance_Km ∈ (0, 500]   ·   Fare_INR ∈ (0, 20000]   ·   Cab_Type ∈ {Sed
 ## 🖥️ Dashboard
 
 <p align="center">
-  <img width="100%" alt="2x2 Cab Booking Analytics Dashboard" src="docs/dashboard_preview.svg" />
+  <img width="100%" alt="2x2 Cab Booking Analytics Dashboard" src="docs/dashboard_preview.png" />
 </p>
 
 | Tab (`app.py`) | Contents |
